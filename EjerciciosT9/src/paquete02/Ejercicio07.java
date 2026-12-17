@@ -27,7 +27,6 @@ public class Ejercicio07 {
 
         String mensajeFinal = "";
 
-        // Se ingresan y suman los números
         for (int i = 0; i < numeros.length; i++) {
 
             System.out.printf("Ingrese un número: ");
@@ -36,7 +35,6 @@ public class Ejercicio07 {
             suma = suma + numeros[i];
         }
 
-        // Se obtiene el promedio
         promedio = suma / numeros.length;
 
         for (int i = 0; i < numeros.length; i++) {
