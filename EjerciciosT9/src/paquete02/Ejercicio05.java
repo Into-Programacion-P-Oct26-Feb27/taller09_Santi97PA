@@ -20,20 +20,15 @@ public class Ejercicio05 {
         Scanner entrada = new Scanner(System.in);
 
         int[] ventas = new int[5];
-        String[] dias = {"Lunes", "Martes", "Miércoles",
-            "Jueves", "Viernes"};
-
+        String[] dias = {"Lunes", "Martes", "Miércoles","Jueves", "Viernes"};
         String mensajeFinal = "";
 
-        // Se ingresan las ventas de cada día
         for (int i = 0; i < ventas.length; i++) {
 
-            System.out.printf("Ingrese las ventas del día %s: ",
-                    dias[i]);
+            System.out.printf("Ingrese las ventas del día %s: ",dias[i]);
             ventas[i] = entrada.nextInt();
         }
-
-        // Se genera el reporte final
+        
         for (int i = 0; i < ventas.length; i++) {
 
             mensajeFinal = String.format("%s- %s $%d\n",
@@ -41,7 +36,6 @@ public class Ejercicio05 {
                     dias[i],
                     ventas[i]);
         }
-
         System.out.printf("%s\n", mensajeFinal);
 
     }
