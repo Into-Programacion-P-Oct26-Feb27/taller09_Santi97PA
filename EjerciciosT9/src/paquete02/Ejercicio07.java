@@ -39,7 +39,6 @@ public class Ejercicio07 {
         // Se obtiene el promedio
         promedio = suma / numeros.length;
 
-        // Se calcula la diferencia y se genera el reporte
         for (int i = 0; i < numeros.length; i++) {
 
             diferencia = numeros[i] - promedio;
